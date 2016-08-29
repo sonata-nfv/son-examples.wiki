@@ -33,8 +33,15 @@ vagrant up
 vagrant ssh
 ```
 
-
-
-## `son-analyze` (??)
+## `son-analyze`
 
 Video: TBD
+
+Warning: the initial `boostrap` command takes some time and bandwidth. 
+
+```bash
+docker pull registry.sonata-nfv.eu:5000/son-analyze:latest
+docker run -it --rm=true -v "/var/run/docker.sock:/var/run/docker.sock" registry.sonata-nfv.eu:5000/son-analyze bootstrap
+docker run -it --rm=true -v "/var/run/docker.sock:/var/run/docker.sock" -v "$(pwd)/outputs:/son-analyze/outputs" registry.sonata-nfv.eu:5000/son-analyze run
+
+```
