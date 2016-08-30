@@ -7,7 +7,7 @@
 ## Preparation
 ```bash
 # clone example service projects
-git cone git@github.com:sonata-nfv/son-examples.git
+git clone git@github.com:sonata-nfv/son-examples.git
 ```
 
 # Single Snort-based Demo
@@ -153,8 +153,56 @@ containernet> ns_input ping -c4 ns_output
 ```
 
 # FW and Snort-based Demo (with monitoring)
+
+The monitoring demo starts after the service has been deployed on son-emu (after the above `son-push` command).
+
+
+The topology file should have the correct setup:
 ```bash
-TBD (Steven?)
+# The service should have been deployed with the correct topology file:
+DCNetwork(controller=RemoteController, monitor=True, enable_learning=True)
+```
+
+```bash
+#SAP VNFs must be deployed in the dummygatekeeper:
+SonataDummyGatekeeperEndpoint("0.0.0.0", 5000, deploy_sap=True)
+```
+
+```bash
+# start the emulator with a demo topology (execute in emulator VM or second terminal)
+cd ~/son-emu
+sudo python src/emuvim/examples/sonata_y1_demo_topology_1_w_ls_and_mon_and_sap.py 
+# push the service package to the emulator gatekeeper
+son-push http://127.0.0.1:5000 -U target/sonata-fw-dpi-service.son
+# instantiate the pushed service on the emulator
+son-push http://127.0.0.1:5000 -D last
+
+# find the ip addresses of the SAPs
+# list running containers
+son-emu-cli compute list
+son-emu-cli compute status -d dc2 -n ns_input
+son-emu-cli compute status -d dc2 -n ns_output
+
+cd ~/son-examples/service-projects/sonata-fw-dpi-service-emu/
+# show contents of monitoring descriptor file:
+msd.yml
+
+# several link and vnf metrics are described in this file and exported to Grafana using this command:
+(this starts a Grafana and Prometheus container and uses son-emu REST api commands)
+son-monitor -msd -f msd.yml
+
+# open Grafana web gui:
+http://localhost:3000
+
+#start some commands:
+containernet> ns_input ping -c4 ns_output
+docker exec -it mn.ns_input ping 202.0.0.1
+
+# check the Grafana graphs 
+
+# stop the monitoring
+son-monitor -msd stop -f msd.yml
+
 ```
 
 # FW and vTC-based Demo
