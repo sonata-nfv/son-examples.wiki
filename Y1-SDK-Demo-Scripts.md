@@ -8,9 +8,20 @@
 ```bash
 # clone example service projects
 git clone git@github.com:sonata-nfv/son-examples.git
+
+# build example containers
+cd son-examples/vnfs
+./build.sh
 ```
 
 # Y1 Review Demo: FW and vTC service
+
+This demo uses multiple terminal windows. The comment before each command indicates where it should be executed.
+
+* Terminal 1 (T1): son-emu 
+* Terminal 2 (T2): son-cli
+* Terminal 3 (T3): interaction with traffic generator container (docker attach)
+* Dashboard 1 (DB1): Browser window showing the vTC dashboard (to be opened during the demo) 
 
 ```bash
 # T2: package service
@@ -37,7 +48,7 @@ vtc_vnf ifconfig
 ns_serviceout ifconfig
 ns_servicein ping -c10 ns_serviceout
 
-# DB: show the ping packets in the dashboard graph
+# DB1: show the ping packets in the dashboard graph
 
 # T3: attach to traffic generator container
 docker attach mn.ns_servicein
