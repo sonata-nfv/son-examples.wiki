@@ -56,7 +56,7 @@ ns_servicein ping -c10 ns_serviceout
 docker attach mn.ns_servicein
 
 # T3: send iperf UDP traffic through chain
-iperf -u -b 1M -t 60 -c 203.0.0.1
+iperf -u -b 1M -t 30 -c 203.0.0.1
 
 # B1: show the iperf traffic in the dashboard graph
 
