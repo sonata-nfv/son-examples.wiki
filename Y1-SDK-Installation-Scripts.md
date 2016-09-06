@@ -24,7 +24,7 @@ docker-compose up -d
 
 ## `son-emu`
 
-Video: https://www.youtube.com/watch?v=PP7G44yQKTI
+Video: https://www.youtube.com/watch?v=IVaMNNCJyms
 
 ```bash
 git clone git@github.com:sonata-nfv/son-emu.git
