@@ -42,9 +42,6 @@ son-push http://127.0.0.1:5000 -D last
 # T2: list running containers (and get IP of vTC dashboard)
 son-emu-cli compute list
 
-# T2: show how we can manipulate the chain (add backward link to be able to ping)
-son-emu-cli network add -src ns_serviceout:serviceout -dst ns_servicein:servicein
-
 # B1: open vTC dashboard and configure the vTC
 # B1: browser: e.g.: 172.17.0.8:8080, sign-up (test@test.com:test), in=input/out=output, button: start, dashboard: home
 
