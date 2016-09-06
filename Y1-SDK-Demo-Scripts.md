@@ -13,7 +13,9 @@ git clone git@github.com:sonata-nfv/son-examples.git
 # Y1 Review Demo: FW and vTC service
 
 ```bash
-# TODO: Packaging
+# T2: package service
+cd son-examples/service-projects/sonata-fw-vtc-service-emu
+son-package --project . -n sonata-fw-vtc-service
 
 # T1: start son-emu with 2-PoP demo topology
 sudo python src/emuvim/examples/sonata_y1_demo_topology_1_w_ls_and_sap.py
