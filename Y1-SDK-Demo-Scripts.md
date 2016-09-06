@@ -27,6 +27,24 @@ son-push http://127.0.0.1:5000 -D last
 # T2: list running containers (and get IP of vTC dashboard)
 son-emu-cli compute list
 
+# open vTC dashboard and configure the vTC
+# browser: e.g.: 172.17.0.6:8080, sign-up (test@test.com:test), in=input/out=output, button: start, dashboard: home
+
+# T1: demonstrate emulator CLI and basic service connectivity
+vtc_vnf ifconfig
+ns_serviceout ifconfig
+ns_servicein ping -c5 ns_serviceout
+
+# DB: show the ping packets in the dashboard graph
+
+# T3: attach to traffic generator container
+docker attach mn.ns_servicein
+
+# T3: run the PCAP traffic replay
+./start_pcap_replay.sh
+
+
+
 
 
 
