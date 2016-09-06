@@ -65,3 +65,8 @@ iperf -u -b 1M -t 60 -c 202.0.0.2
 
 
 ```
+
+## TODOs
+
+* integrate son-publish / son-catalogue step
+* ...
