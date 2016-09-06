@@ -35,7 +35,7 @@ son-emu-cli compute list
 # T1: demonstrate emulator CLI and basic service connectivity
 vtc_vnf ifconfig
 ns_serviceout ifconfig
-ns_servicein ping -c5 ns_serviceout
+ns_servicein ping -c10 ns_serviceout
 
 # DB: show the ping packets in the dashboard graph
 
