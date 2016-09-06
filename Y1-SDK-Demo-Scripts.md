@@ -21,7 +21,7 @@ This demo uses multiple terminal windows. The comment before each command indica
 * Terminal 1 (T1): son-emu 
 * Terminal 2 (T2): son-cli
 * Terminal 3 (T3): interaction with traffic generator container (docker attach)
-* Dashboard 1 (DB1): Browser window showing the vTC dashboard (to be opened during the demo) 
+* Browser 1 (B1): Browser window showing the vTC dashboard (to be opened during the demo) 
 
 ```bash
 # T2: package service
@@ -40,15 +40,15 @@ son-push http://127.0.0.1:5000 -D last
 # T2: list running containers (and get IP of vTC dashboard)
 son-emu-cli compute list
 
-# open vTC dashboard and configure the vTC
-# browser: e.g.: 172.17.0.6:8080, sign-up (test@test.com:test), in=input/out=output, button: start, dashboard: home
+# B1: open vTC dashboard and configure the vTC
+# B1: browser: e.g.: 172.17.0.6:8080, sign-up (test@test.com:test), in=input/out=output, button: start, dashboard: home
 
 # T1: demonstrate emulator CLI and basic service connectivity
 vtc_vnf ifconfig
 ns_serviceout ifconfig
 ns_servicein ping -c10 ns_serviceout
 
-# DB1: show the ping packets in the dashboard graph
+# B1: show the ping packets in the dashboard graph
 
 # T3: attach to traffic generator container
 docker attach mn.ns_servicein
