@@ -63,6 +63,11 @@ iperf -u -b 1M -t 60 -c 203.0.0.1
 # T3: run the PCAP traffic replay (this is broken at the moment, the switch seems to block the traffic)
 ./start_pcap_replay.sh
 
+# B1: show the PCAP traffic in the dashboard graph (traffic classification can be seen)
+
+
+# TODO continue (show monitoring)
+# TODO continue (curl call to block iperf traffic, show drop in graph)
 
 
 
