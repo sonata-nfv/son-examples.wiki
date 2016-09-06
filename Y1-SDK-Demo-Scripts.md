@@ -37,6 +37,8 @@ son-push http://127.0.0.1:5000 -U target/sonata-fw-vtc-service.son
 # T2: instantiate service
 son-push http://127.0.0.1:5000 -D last
 
+# (wait ~30seconds until the complete service is up)
+
 # T2: list running containers (and get IP of vTC dashboard)
 son-emu-cli compute list
 
