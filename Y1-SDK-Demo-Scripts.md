@@ -56,7 +56,7 @@ son-package --project . -n sonata-fw-vtc-service
 ### Part 4: Demonstrate emulator / monitoring
 ###
 # T1: start son-emu with 2-PoP demo topology
-sudo python src/emuvim/examples/sonata_y1_demo_topology_1_w_ls_and_mon_and_sap.py 
+sudo python son-emu/src/emuvim/examples/sonata_y1_demo_topology_1_w_ls_and_mon_and_sap.py 
 
 # T2: upload service package
 son-push http://127.0.0.1:5000 -U target/sonata-fw-vtc-service.son 
