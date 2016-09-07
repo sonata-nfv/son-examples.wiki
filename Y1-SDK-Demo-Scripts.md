@@ -92,11 +92,20 @@ iperf -u -t 30 -c 203.0.0.1 -b 50M
 
 # B1: show the iperf traffic in the dashboard graph
 
+###
+### demonstrate VNF reconfiguration / API testing
+###
+# T2: use vFW API to block the iperf traffic (like the SSM would do)
+curl -X POST http://172.17.0.10:8080/stats/flowentry/add -v -d '{"dpid": 1, "cookie": 200, "priority": 1000, "match": {"dl_type": 0x0800, "nw_proto": 17, "udp_dst": 5001}}'
 
+# T3: send additional iperf UDP traffic through chain (simulate attack)
+iperf -u -t 30 -c 203.0.0.1 -b 50M
+
+# B1: show the iperf traffic in the dashboard graph (it should not arrive at the vTC anymore)
 
 
 # TODO continue (show monitoring)
-# TODO continue (curl call to block iperf traffic, show drop in graph)
+
 
 
 
