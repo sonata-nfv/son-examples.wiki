@@ -96,7 +96,7 @@ docker attach mn.ns_servicein
 # B1: show the PCAP traffic in the dashboard graph (traffic classification can be seen)
 
 # T3: send additional iperf UDP traffic through chain (simulate attack)
-iperf -u -t 30 -c 203.0.0.1 -b 50M
+iperf -u -t 300 -c 203.0.0.1 -b 50M
 
 # B1: show the iperf traffic in the dashboard graph
 # B2: show the iperf traffic in the monitoring dashboard 
@@ -113,10 +113,7 @@ curl -X POST http://172.17.0.10:8080/stats/flowentry/add -v -d '{"dpid": 1, "coo
 # T2: check the installed flowrules in the fw_vnf (via its REST API)
 curl -X GET http://172.17.0.6:8080/stats/flow/1
 
-# T3: send additional iperf UDP traffic through chain (simulate attack)
-iperf -u -t 30 -c 203.0.0.1 -b 50M
-
-# B1: show the iperf traffic in the dashboard graph (it should not arrive at the vTC anymore)
+# B1: show the iperf traffic in the dashboard graph (it should not arrive at the vTC anymore: drop in the top left grpah)
 
 
 (end of demo)
