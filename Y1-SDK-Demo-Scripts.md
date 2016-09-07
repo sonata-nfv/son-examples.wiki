@@ -40,10 +40,10 @@ subl .
 ### demonstrate son-sdk-catalogue
 ###
 # T2: publish a descriptor to the SDK catalogue
-son-publish --component sources/vnf/snort-vnf/snort-vnfd.yml
+son-publish --component sources/vnf/vtc-vnf/vtc-vnfd.yml
 
 # T2: delete published descriptor file to show how it is pulled form the catalogue during packaging
-rm ources/vnf/snort-vnf/snort-vnfd.yml
+rm sources/vnf/vtc-vnf/vtc-vnfd.yml
 
 ###
 ### demonstrate packaging
