@@ -7,7 +7,7 @@
 ## Preparation
 ```bash
 # run SDK catalogues (add http://127.0.0.1:4012 to workspace.yml in e.g. ~/.son-workspace)
-cd son-catalogue/
+cd son-catalogue/son-sdk-catalogue/
 docker-compose up -d
 
 # clone example service projects
