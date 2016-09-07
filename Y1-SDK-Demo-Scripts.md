@@ -82,7 +82,7 @@ iperf -u -b 1M -t 30 -c 203.0.0.1
 
 ## Other useful commands
 
-```
+```bash
 
 # manually add backward link to chain
 son-emu-cli network add -src ns_serviceout:serviceout -dst ns_servicein:servicein
