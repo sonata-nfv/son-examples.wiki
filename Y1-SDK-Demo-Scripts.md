@@ -26,7 +26,7 @@ This demo uses multiple terminal windows. The comment before each command indica
 * Terminal 2 (T2): son-cli
 * Terminal 3 (T3): interaction with traffic generator container (docker attach)
 * Browser 1 (B1): Browser window showing the vTC dashboard (to be opened during the demo) 
-
+* Browser 2 (B2): Browser window showing the SDK monitoring Grafana dashboard (to be opened during the demo, localhost:3000) 
 ```bash
 
 ### 
@@ -75,9 +75,15 @@ son-emu-cli compute list
 # T1: demonstrate emulator CLI and basic service connectivity
 vtc_vnf ifconfig
 ns_serviceout ifconfig
+
+# show monitoring here so the next steps can be visualized in the monitoring (metrics are defined in msd.yml)
+sudo son-monitor msd -f msd.yml
+# B2: show the monitored metrics in the Grafana dashboard (son-monitor-fw-vtc-service)
+# ping packets can be monitored (ping from emulator)
 ns_servicein ping -c10 ns_serviceout
 
 # B1: show the ping traffic in the dashboard graph
+# B2: show the ping traffic in the monitoring dashboard 
 
 # T3: attach to traffic generator container
 docker attach mn.ns_servicein
@@ -91,10 +97,13 @@ docker attach mn.ns_servicein
 iperf -u -t 30 -c 203.0.0.1 -b 50M
 
 # B1: show the iperf traffic in the dashboard graph
+# B2: show the iperf traffic in the monitoring dashboard 
 
 ###
 ### demonstrate VNF reconfiguration / API testing
 ###
+# T2: list running containers (and get IP of fw_vnf)
+son-emu-cli compute list
 # T2: use vFW API to block the iperf traffic (like the SSM would do)
 curl -X POST http://172.17.0.10:8080/stats/flowentry/add -v -d '{"dpid": 1, "cookie": 200, "priority": 1000, "match": {"dl_type": 0x0800, "nw_proto": 17, "udp_dst": 5001}}'
 
@@ -104,7 +113,11 @@ iperf -u -t 30 -c 203.0.0.1 -b 50M
 # B1: show the iperf traffic in the dashboard graph (it should not arrive at the vTC anymore)
 
 
-# TODO continue (show monitoring)
+# check the installed flowrules in the fw_vnf (via Docker)
+docker exec -it mn.fw_vnf ovs-ofctl dump-flows ovs1
+
+# check the installed flowrules in the fw_vnf (via its REST API)
+curl -X GET http://172.17.0.6:8080/stats/flow/1
 
 
 
@@ -116,7 +129,7 @@ iperf -u -t 30 -c 203.0.0.1 -b 50M
 ## TODOs
 
 * integrate son-publish / son-catalogue step
-* integrate son-monitor steps
+
 
 ## Other useful commands
 
