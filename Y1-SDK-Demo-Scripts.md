@@ -30,14 +30,14 @@ This demo uses multiple terminal windows. The comment before each command indica
 ```bash
 
 ### 
-### demonstrate descriptors and project contents
+### Part 1: Demonstrate descriptors and project contents
 ###
 cd son-examples/service-projects/sonata-fw-vtc-service-emu
 # T2: show contents of descriptors (any editor)
 subl .
 
 ###
-### demonstrate son-sdk-catalogue
+### Part 2: Demonstrate son-sdk-catalogue
 ###
 # T2: publish a descriptor to the SDK catalogue
 son-publish --component sources/vnf/vtc-vnf/vtc-vnfd.yml
@@ -46,14 +46,14 @@ son-publish --component sources/vnf/vtc-vnf/vtc-vnfd.yml
 rm sources/vnf/vtc-vnf/vtc-vnfd.yml
 
 ###
-### demonstrate packaging
+### Part 3: Demonstrate packaging
 ###
 # T2: package service
 cd son-examples/service-projects/sonata-fw-vtc-service-emu
 son-package --project . -n sonata-fw-vtc-service
 
 ###
-### demonstrate emulator / monitoring
+### Part 4: Demonstrate emulator / monitoring
 ###
 # T1: start son-emu with 2-PoP demo topology
 sudo python src/emuvim/examples/sonata_y1_demo_topology_1_w_ls_and_mon_and_sap.py 
@@ -100,7 +100,7 @@ iperf -u -t 30 -c 203.0.0.1 -b 50M
 # B2: show the iperf traffic in the monitoring dashboard 
 
 ###
-### demonstrate VNF reconfiguration / API testing
+### Part 5: Demonstrate VNF reconfiguration / API testing
 ###
 # T2: list running containers (and get IP of fw_vnf)
 son-emu-cli compute list
@@ -128,7 +128,7 @@ curl -X GET http://172.17.0.6:8080/stats/flow/1
 
 ## TODOs
 
-* integrate son-publish / son-catalogue step
+* ...
 
 
 ## Other useful commands
