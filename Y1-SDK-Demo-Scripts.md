@@ -79,3 +79,18 @@ iperf -u -b 1M -t 30 -c 203.0.0.1
 
 * integrate son-publish / son-catalogue step
 * integrate son-monitor steps
+
+## Other useful commands
+
+```
+
+# manually add backward link to chain
+son-emu-cli network add -src ns_serviceout:serviceout -dst ns_servicein:servicein
+
+# tcp replay preparation and execution
+tcpprep --auto=client --pcap=getall.pcap --cachefile=input.cache
+tcprewrite --endpoints=200.0.0.1:202.0.0.2 --skipbroadcast --cachefile=input.cache -i getall.pcap -o output.pcap
+tcpreplay -i servicein --loop=0 output.pcap
+
+
+```
