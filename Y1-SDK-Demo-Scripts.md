@@ -28,6 +28,25 @@ This demo uses multiple terminal windows. The comment before each command indica
 * Browser 1 (B1): Browser window showing the vTC dashboard (to be opened during the demo) 
 
 ```bash
+
+### 
+### demonstrate descriptors and project contents
+###
+cd son-examples/service-projects/sonata-fw-vtc-service-emu
+# show contents of descriptors (any editor)
+subl .
+
+###
+### demonstrate son-sdk-catalogue
+###
+# publish a descriptor to the SDK catalogue
+son-publish --component sources/vnf/snort-vnf/snort-vnfd.yml
+
+# delete published descriptor file to show how it is pulled form the catalogue during packaging
+
+###
+### demonstrate packaging
+###
 # T2: package service
 cd son-examples/service-projects/sonata-fw-vtc-service-emu
 son-package --project . -n sonata-fw-vtc-service
