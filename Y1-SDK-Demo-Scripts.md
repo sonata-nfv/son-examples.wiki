@@ -76,13 +76,15 @@ son-emu-cli compute list
 vtc_vnf ifconfig
 ns_serviceout ifconfig
 
-# show monitoring here so the next steps can be visualized in the monitoring (metrics are defined in msd.yml)
+# T2: Activate monitoring so the next steps can be visualized in the monitoring (metrics are defined in msd.yml)
 sudo son-monitor msd -f msd.yml
+
 # B2: show the monitored metrics in the Grafana dashboard (son-monitor-fw-vtc-service)
-# ping packets can be monitored (ping from emulator)
+
+# T1: Send some pings through the service to have something to monitor
 ns_servicein ping -c10 ns_serviceout
 
-# B1: show the ping traffic in the dashboard graph
+# B1: show the ping traffic in the vTC dashboard
 # B2: show the ping traffic in the monitoring dashboard 
 
 # T3: attach to traffic generator container
@@ -104,6 +106,7 @@ iperf -u -t 30 -c 203.0.0.1 -b 50M
 ###
 # T2: list running containers (and get IP of fw_vnf)
 son-emu-cli compute list
+
 # T2: use vFW API to block the iperf traffic (like the SSM would do)
 curl -X POST http://172.17.0.10:8080/stats/flowentry/add -v -d '{"dpid": 1, "cookie": 200, "priority": 1000, "match": {"dl_type": 0x0800, "nw_proto": 17, "udp_dst": 5001}}'
 
@@ -112,23 +115,14 @@ iperf -u -t 30 -c 203.0.0.1 -b 50M
 
 # B1: show the iperf traffic in the dashboard graph (it should not arrive at the vTC anymore)
 
-
-# check the installed flowrules in the fw_vnf (via Docker)
-docker exec -it mn.fw_vnf ovs-ofctl dump-flows ovs1
-
 # check the installed flowrules in the fw_vnf (via its REST API)
 curl -X GET http://172.17.0.6:8080/stats/flow/1
-
-
-
-
-
 
 ```
 
 ## TODOs
 
-* ...
+* Monitoring CLI ends with a bug if its a fresh installation from son-cli repo
 
 
 ## Other useful commands
@@ -142,6 +136,9 @@ son-emu-cli network add -src ns_serviceout:serviceout -dst ns_servicein:servicei
 tcpprep --auto=client --pcap=getall.pcap --cachefile=input.cache
 tcprewrite --endpoints=200.0.0.1:202.0.0.2 --skipbroadcast --cachefile=input.cache -i getall.pcap -o output.pcap
 tcpreplay -i servicein --loop=0 output.pcap
+
+# check the installed flowrules in the fw_vnf (via Docker)
+docker exec -it mn.fw_vnf ovs-ofctl dump-flows ovs1
 
 
 ```
