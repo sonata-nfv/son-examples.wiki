@@ -115,7 +115,7 @@ iperf -u -t 30 -c 203.0.0.1 -b 50M
 
 # B1: show the iperf traffic in the dashboard graph (it should not arrive at the vTC anymore)
 
-# check the installed flowrules in the fw_vnf (via its REST API)
+# T2: check the installed flowrules in the fw_vnf (via its REST API)
 curl -X GET http://172.17.0.6:8080/stats/flow/1
 
 ```
