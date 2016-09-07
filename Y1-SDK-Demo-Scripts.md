@@ -33,16 +33,17 @@ This demo uses multiple terminal windows. The comment before each command indica
 ### demonstrate descriptors and project contents
 ###
 cd son-examples/service-projects/sonata-fw-vtc-service-emu
-# show contents of descriptors (any editor)
+# T2: show contents of descriptors (any editor)
 subl .
 
 ###
 ### demonstrate son-sdk-catalogue
 ###
-# publish a descriptor to the SDK catalogue
+# T2: publish a descriptor to the SDK catalogue
 son-publish --component sources/vnf/snort-vnf/snort-vnfd.yml
 
-# delete published descriptor file to show how it is pulled form the catalogue during packaging
+# T2: delete published descriptor file to show how it is pulled form the catalogue during packaging
+rm ources/vnf/snort-vnf/snort-vnfd.yml
 
 ###
 ### demonstrate packaging
@@ -51,6 +52,9 @@ son-publish --component sources/vnf/snort-vnf/snort-vnfd.yml
 cd son-examples/service-projects/sonata-fw-vtc-service-emu
 son-package --project . -n sonata-fw-vtc-service
 
+###
+### demonstrate emulator / monitoring
+###
 # T1: start son-emu with 2-PoP demo topology
 sudo python src/emuvim/examples/sonata_y1_demo_topology_1_w_ls_and_mon_and_sap.py 
 
