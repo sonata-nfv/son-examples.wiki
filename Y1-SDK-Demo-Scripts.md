@@ -82,15 +82,17 @@ ns_servicein ping -c10 ns_serviceout
 # T3: attach to traffic generator container
 docker attach mn.ns_servicein
 
-# T3: send iperf UDP traffic through chain
-iperf -u -b 1M -t 30 -c 203.0.0.1
+# T3: run the PCAP traffic replay
+./start_pcap_replay.sh &
+
+# B1: show the PCAP traffic in the dashboard graph (traffic classification can be seen)
+
+# T3: send additional iperf UDP traffic through chain (simulate attack)
+iperf -u -t 30 -c 203.0.0.1 -b 50M
 
 # B1: show the iperf traffic in the dashboard graph
 
-# T3: run the PCAP traffic replay (this is broken at the moment, the switch seems to block the traffic)
-./start_pcap_replay.sh
 
-# B1: show the PCAP traffic in the dashboard graph (traffic classification can be seen)
 
 
 # TODO continue (show monitoring)
