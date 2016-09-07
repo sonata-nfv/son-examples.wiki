@@ -1,6 +1,6 @@
 ## `son-cli`
 
-Video: TBD
+Video: https://www.youtube.com/watch?v=rbT1z4CPemA
 
 ```bash
 sudo apt-key adv --keyserver keyserver.ubuntu.com --recv-keys D0DF34A30A4FE3F8
@@ -11,7 +11,7 @@ sudo apt-get install sonata-cli
 
 ## `son-sdk-catalogues`
 
-Video: TBD
+Video: https://www.youtube.com/watch?v=1amvTyBMwuk
 
 ```bash
 docker pull registry.sonata-nfv.eu:5000/sdk-catalogue
