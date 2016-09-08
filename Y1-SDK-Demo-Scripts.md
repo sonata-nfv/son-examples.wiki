@@ -124,14 +124,12 @@ curl -X GET http://172.17.0.6:8080/stats/flow/1
 
 ```
 
-## TODOs
-
-* Monitoring CLI ends with a bug if its a fresh installation from son-cli repo
-
-
 ## Other useful commands
 
 ```bash
+
+# run terminator with preset demo layout (in the demo VM)
+terminator -l sonata 
 
 # manually add backward link to chain
 son-emu-cli network add -src ns_serviceout:serviceout -dst ns_servicein:servicein
@@ -146,3 +144,8 @@ docker exec -it mn.fw_vnf ovs-ofctl dump-flows ovs1
 
 
 ```
+
+
+## TODOs
+
+* -
