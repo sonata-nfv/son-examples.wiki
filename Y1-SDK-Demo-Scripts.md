@@ -27,6 +27,8 @@ This demo uses multiple terminal windows. The comment before each command indica
 * Terminal 3 (T3): interaction with traffic generator container (docker attach)
 * Browser 1 (B1): Browser window showing the vTC dashboard (to be opened during the demo) 
 * Browser 2 (B2): Browser window showing the SDK monitoring Grafana dashboard (to be opened during the demo, localhost:3000) 
+* RoboMongo 1 (R1): Robo Mongo to show content of catalogues
+
 ```bash
 
 ### 
@@ -41,6 +43,8 @@ subl .
 ###
 # T2: publish a descriptor to the SDK catalogue
 son-publish --component sources/vnf/vtc-vnf/vtc-vnfd.yml
+
+# R1: show descriptor in catalogue data base with RoboMongo
 
 # T2: delete published descriptor file to show how it is pulled form the catalogue during packaging
 rm sources/vnf/vtc-vnf/vtc-vnfd.yml
