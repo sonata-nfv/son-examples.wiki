@@ -76,14 +76,14 @@ son-emu-cli compute list
 # B1: open vTC dashboard and configure the vTC
 # B1: browser: e.g.: 172.17.0.12:8080, sign-up (test@test.com:test), in=input/out=output, button: start, dashboard: home
 
-# T1: demonstrate emulator CLI and basic service connectivity
-vtc_vnf ifconfig
-ns_serviceout ifconfig
-
 # T2: Activate monitoring so the next steps can be visualized in the monitoring (metrics are defined in msd.yml)
 sudo son-monitor msd -f msd.yml
 
 # B2: show the monitored metrics in the Grafana dashboard (son-monitor-fw-vtc-service)
+
+# T1: demonstrate emulator CLI and basic service connectivity
+vtc_vnf ifconfig
+ns_serviceout ifconfig
 
 # T1: Send some pings through the service to have something to monitor
 ns_servicein ping -c10 ns_serviceout
