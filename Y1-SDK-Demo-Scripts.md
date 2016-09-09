@@ -74,7 +74,7 @@ son-push http://127.0.0.1:5000 -D last
 son-emu-cli compute list
 
 # B1: open vTC dashboard and configure the vTC
-# B1: browser: e.g.: 172.17.0.8:8080, sign-up (test@test.com:test), in=input/out=output, button: start, dashboard: home
+# B1: browser: e.g.: 172.17.0.12:8080, sign-up (test@test.com:test), in=input/out=output, button: start, dashboard: home
 
 # T1: demonstrate emulator CLI and basic service connectivity
 vtc_vnf ifconfig
@@ -114,9 +114,6 @@ son-emu-cli compute list
 # T2: use vFW API to block the iperf traffic (like the SSM would do)
 curl -X POST http://172.17.0.10:8080/stats/flowentry/add -v -d '{"dpid": 1, "cookie": 200, "priority": 1000, "match": {"dl_type": 0x0800, "nw_proto": 17, "udp_dst": 5001}}'
 
-# T2: check the installed flowrules in the fw_vnf (via its REST API)
-curl -X GET http://172.17.0.6:8080/stats/flow/1
-
 # B1: show the iperf traffic in the dashboard graph (it should not arrive at the vTC anymore: drop in the top left grpah)
 
 
@@ -141,6 +138,9 @@ tcpreplay -i servicein --loop=0 output.pcap
 
 # check the installed flowrules in the fw_vnf (via Docker)
 docker exec -it mn.fw_vnf ovs-ofctl dump-flows ovs1
+
+# T2: check the installed flowrules in the fw_vnf (via its REST API)
+curl -X GET http://172.17.0.10:8080/stats/flow/1
 
 
 ```
