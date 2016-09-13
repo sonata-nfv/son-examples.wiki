@@ -116,8 +116,12 @@ curl -X POST http://172.17.0.10:8080/stats/flowentry/add -v -d '{"dpid": 1, "coo
 
 # B1: show the iperf traffic in the dashboard graph (it should not arrive at the vTC anymore: drop in the top left grpah)
 
+#(end of wp 3demo)
 
-(end of demo)
+# push package to SP to hand over to WP4
+cd son-examples/service-projects/sonata-fw-vtc-service-sp/
+son-push -U target/sonata-fw-vtc-service-sp.son http://sp.int3.sonata-nfv.eu:32001
+
 
 ```
 
