@@ -15,6 +15,7 @@ It is assumed that:
 # Using an instantiated service
 
 # Monitoring the service
+Monitoring is one of the crucial processes for the **Operations** (the **Ops**, on **DevOps**). And monitoring in highly dynamic environment, such as the ones related with NFV/SDN, must be at least as dynamic.
 
 # Being notified of an alert
 
