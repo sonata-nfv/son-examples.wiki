@@ -2,6 +2,7 @@ This page summarises the SP's demo scripts.
 
 # Assumptions
 It is assumed that:
+
 1. Catalogues started as being empty before the SDK's demo;
 1. SDK's demo ended with `son-push` pushing a valid `package` through the interface with the SP.
 
