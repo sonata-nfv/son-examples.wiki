@@ -9,18 +9,24 @@ It is assumed that:
 # On-boarding a package
 This demonstration picks up where the SDK one left: with a package containing one service and two functions that has been submitted to the SONATA's Service Platform.
 
-**Action:** **Felipe**: In the **GUI**, show `packages`, `services` and `functions`.
+**Felipe**: In the **GUI**, show `packages`, `services` and `functions`.
 
 This can be seen in the Service Platform's GUI. Please note that the package is really an 'aggregator' of services and functions for the Service Platform. Packages are not relevant on the Service Platform's realm, apart from that.
 
 # Instantiating a service
 Services that are part of the Service Platform's provider Catalogue can be made available to the Business Support Systems (BSS), for Customers to instantiate them.
 
-**Action:** **Felipe:** In the **BSS**, show **Available services**;
+**Felipe:** In the **BSS**, show **Available services**;
 
-**Action:** **Felipe:** In the **BSS**, request a **service instantiation**;
+From these available services the customer can choose the one that he/she wants to instantiate. So let's instantiate the only one that we have available for the moment.
 
-**Action:** **José:** Show supporting slides, **Instantiating a Service**;
+**Felipe:** In the **BSS**, request a **service instantiation**.
+
+**Felipe:** In the **BSS**, show **Requests**.
+
+Ok, the request has been done from the BSS to the Service Platform, and while it is being executed, let's see in more detail.
+
+**José:** Show supporting slides, **Instantiating a Service**.
 
 
 # Using an instantiated service
@@ -29,6 +35,8 @@ Services that are part of the Service Platform's provider Catalogue can be made 
 Monitoring is one of the crucial processes for the **Operations** (the **Ops**, on **DevOps**). And monitoring in highly dynamic environment, such as the ones related with NFV/SDN, must be at least as dynamic.
 
 # Being notified of an alert
+
+**José:** Show supporting slides, **Email ALert**.
 
 # Developing a Service Specific Manager (SSM)
 
