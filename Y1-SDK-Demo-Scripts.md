@@ -73,7 +73,7 @@ son-push http://127.0.0.1:5000 -D last
 son-emu-cli compute list
 
 # B1: open vTC dashboard and configure the vTC
-# B1: browser: e.g.: 172.17.0.12:8080, sign-up (test@test.com:test), in=input/out=output, button: start, dashboard: home
+# B1: browser: e.g.: 172.17.0.12:8080, sign-in (admin:admin), in=input/out=output, button: start, dashboard: home
 
 # T2: Activate monitoring so the next steps can be visualized in the monitoring (metrics are defined in msd.yml)
 sudo son-monitor msd -f msd.yml
