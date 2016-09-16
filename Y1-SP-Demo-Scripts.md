@@ -7,16 +7,20 @@ It is assumed that:
 1. SDK's demo ended with `son-push` pushing a valid `package` through the interface with the SP.
 
 # On-boarding a package
+This demonstration picks up where the SDK one left: with a package containing one service and two functions that has been submitted to the SONATA's Service Platform.
 
-**Action:** In the **GUI**, show `packages`, `services` and `functions`.
+**Action:** **Felipe**: In the **GUI**, show `packages`, `services` and `functions`.
+
+This can be seen in the Service Platform's GUI. Please note that the package is really an 'aggregator' of services and functions for the Service Platform. Packages are not relevant on the Service Platform's realm, apart from that.
 
 # Instantiating a service
+Services that are part of the Service Platform's provider Catalogue can be made available to the Business Support Systems (BSS), for Customers to instantiate them.
 
-**Actions:**
+**Action:** **Felipe:** In the **BSS**, show **Available services**;
 
-1. **Felipe:** In the **BSS**, show **Available services**;
-1. **Felipe:** In the **BSS**, request a **service instantiation**;
-1. **José:** Show supporting slides, **Instantiating a Service**;
+**Action:** **Felipe:** In the **BSS**, request a **service instantiation**;
+
+**Action:** **José:** Show supporting slides, **Instantiating a Service**;
 
 
 # Using an instantiated service
