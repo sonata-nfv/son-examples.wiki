@@ -8,9 +8,15 @@ It is assumed that:
 
 # On-boarding a package
 
-**Action:** Show `packages`, `services` and `functions` through the **GUI**.
+**Action:** In the **GUI**, show `packages`, `services` and `functions`.
 
 # Instantiating a service
+
+**Actions:**
+1. **Felipe:** In the **BSS**, show **Available services**;
+1. **Felipe:** In the **BSS**, request a **service instantiation**;
+1. **José:** Show supporting slides, **Instantiating a Service**;
+
 
 # Using an instantiated service
 
