@@ -53,7 +53,6 @@ rm sources/vnf/vtc-vnf/vtc-vnfd.yml
 ### Part 3: Demonstrate packaging
 ###
 # T2: package service
-cd son-examples/service-projects/sonata-fw-vtc-service-emu
 son-package --project . -n sonata-fw-vtc-service
 
 ###
