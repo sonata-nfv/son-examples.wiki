@@ -146,6 +146,11 @@ docker exec -it mn.fw_vnf ovs-ofctl dump-flows ovs1
 curl -X GET http://172.17.0.10:8080/stats/flow/1
 
 
+# if the vTC stops forwarding, the pfbridge util needs to be restarted
+cd ~/gowork/src/pfring_web_api/vtc/PF_RING/userland/examples
+./pfbridge -a $IFIN -b $IFOUT -d "http://"$IPP":8086" &
+
+
 ```
 
 
