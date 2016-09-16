@@ -13,6 +13,7 @@ It is assumed that:
 # Instantiating a service
 
 **Actions:**
+
 1. **Felipe:** In the **BSS**, show **Available services**;
 1. **Felipe:** In the **BSS**, request a **service instantiation**;
 1. **José:** Show supporting slides, **Instantiating a Service**;
