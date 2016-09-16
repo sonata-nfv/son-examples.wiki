@@ -6,6 +6,10 @@ It is assumed that:
 1. Catalogues started as being empty before the SDK's demo;
 1. SDK's demo ended with `son-push` pushing a valid `package` through the interface with the SP.
 
+# Service Platform high level description
+
+**José:** Show supporting slides, **SP Infrastructure at a glance**.
+
 # On-boarding a package
 This demonstration picks up where the SDK one left: with a package containing one service and two functions that has been submitted to the SONATA's Service Platform.
 
@@ -24,7 +28,7 @@ From these available services the customer can choose the one that he/she wants 
 
 **Felipe:** In the **BSS**, show **Requests**.
 
-Ok, the request has been done from the BSS to the Service Platform, and while it is being executed, let's see in more detail.
+Ok, the request has been done from the BSS to the Service Platform, and while it is being `INSTANTIATING`, let's see in more detail how that really happens.
 
 **José:** Show supporting slides, **Instantiating a Service**.
 
