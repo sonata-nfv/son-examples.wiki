@@ -18,6 +18,8 @@ It is assumed that:
 
 # Developing a Service Specific Manager (SSM)
 
+Specific Managers, for both Services and Functions, are a key innovation of this platform.
+
 # On-boarding an updated package
 
 # Checking the SSM's effectiveness
@@ -26,5 +28,6 @@ It is assumed that:
 This slide summarises the **key takeaways** from the SONATA Service Platform demo.
 
 ## Fast time-to-market
+## Specific Managers
 ## Reuse of already defined functions
 ## Openness: REST-based interfaces, in JSON or YAML
