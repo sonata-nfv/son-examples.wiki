@@ -23,4 +23,8 @@ It is assumed that:
 # Checking the SSM's effectiveness
 
 # Key takeaways
-* 
+This slide summarises the **key takeaways** from the SONATA Service Platform demo.
+
+## Fast time-to-market
+## Reuse of already defined functions
+## Openness: REST-based interfaces, in JSON or YAML
