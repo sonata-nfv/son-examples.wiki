@@ -43,18 +43,28 @@ It is.  We can see the service instantiation status as being `READY`. As I have 
 
 **Felipe:** In the **BSS**, show **Network Services Instances** (status should be **normal operation**)
 
+# Monitoring the service
+Monitoring is one of the crucial processes for the **Operations** (the **Ops**, on **DevOps**). And monitoring in highly dynamic environment, such as the ones related with NFV/SDN, must be at least as dynamic.
+
+As we have told you before, one of the consequences of a successful instantiation of a service is the notification to the **Monitoring** sub-system.
+
+**Felipe:** In the **GUI** show monitoring of both VNFs (vTC and firewall)
+
+As you can see, both functions are working fine. 
+
+When the developer wrote the NSD, he/she has included in it a monitoring rule that will make the monitoring system send an alert whenever the **CPU load is higher than 85% for a number of consecutive seconds**. Let's use the service a bit and check that **Ops** related flow.
 
 # Using an instantiated service
-Ok, now the service can be used. Let's do it by first knowing which IP address has been given to its functions.
-
-**Felipe:** In the **GUI** 
+Ok, now we will use the service. We can get the IP addresses that have been given to these functions.
 
 **Felipe:** In the **GUI** go to the Monitoring > VNFs > vTC menu option and look for the **IP address**.
 
+We can now start using the **vTC**.
 
+**Felipe:** Start generating some traffic
 
-# Monitoring the service
-Monitoring is one of the crucial processes for the **Operations** (the **Ops**, on **DevOps**). And monitoring in highly dynamic environment, such as the ones related with NFV/SDN, must be at least as dynamic.
+**Felipe:** In the browser, access the vTC dashboard
+
 
 # Being notified of an alert
 
