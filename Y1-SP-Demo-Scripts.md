@@ -37,9 +37,12 @@ Ok, the request has been done from the BSS to the Service Platform, and while it
 
 Let's see if the service has been successfully instantiated...
 
+**Felipe:** In the **BSS**, show **Requests** (status should be **READY**)
+
+It is.  We can see the service instantiation status as being `READY`. As I have shown you previously, a consequence of this is a Network Service Record (NSR) and a VNF Record (VNFR) to be generated and stored in the Repositories.
+
 **Felipe:** In the **BSS**, show **Network Services Instances** (status should be **normal operation**)
 
-It is.  
 
 # Using an instantiated service
 Ok, now the service can be used. Let's do it by first knowing which IP address has been given to its functions.
