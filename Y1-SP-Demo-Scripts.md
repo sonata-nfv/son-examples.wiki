@@ -65,14 +65,27 @@ We can now start using the **vTC**.
 
 **Felipe:** In the browser, access the vTC dashboard
 
+As you can see, traffic is passing through the vTC function. 
+
+**Felipe:** Start generating even MORE traffic
+
+Now, imagine the service user starts stressing the service, with a series of downloads. We can see it here, in the number of bits hitting the service. The platform operator can also see it in the GUI: in this case, it is the firewall VNF's CPU that is having the highest load.
+
+**Felipe:** In the **GUI** go to the Monitoring > VNFs > firewall menu option and show the **CPU load** 
+
+All this must have fired an alarm in our monitoring subsystem, as you can see in the GUI.
+
+**Felipe:** In the **GUI** go to the Alarms menu option and show the **alarm** 
 
 # Being notified of an alert
+The Monitoring sub-system sends an email to the developer, describing the alarm.
 
-**José:** Show supporting slides, **Email ALert**.
+**José:** Show supporting slides, **Email Alert**.
+
+The developer therefore possess the information about the performance of his/her service which, in this example, is not very good. Therefore, he/she develops a Service Specific Manager (SSM) to address this.
 
 # Developing a Service Specific Manager (SSM)
-
-Specific Managers, for both Services and Functions, are a key innovation of this platform.
+Specific Managers, for both Services and Functions, are one of the key innovation of this platform. Through them, developers can more adequately provide different kinds of managers to their services and functions.
 
 # On-boarding an updated package
 
