@@ -43,6 +43,10 @@ It is.  We can see the service instantiation status as being `READY`. As I have 
 
 **Felipe:** In the **BSS**, show `Network Services Instances` (status should be `normal operation`)
 
+Let's check what happened in terms of the Infrastructure.
+
+**José:** Show supporting slides, **Infrastructure Abstraction**
+
 # Monitoring the service
 Monitoring is one of the crucial processes for the **Operations** (the **Ops**, on **DevOps**). And monitoring in highly dynamic environment, such as the ones related with NFV/SDN, must be at least as dynamic.
 
@@ -71,7 +75,7 @@ As you can see, traffic is passing through the vTC function.
 
 Now, imagine the service user starts stressing the service, with a series of downloads. We can see it here, in the number of bits hitting the service. The platform operator can also see it in the GUI: in this case, it is the firewall VNF's CPU that is having the highest load.
 
-**Felipe:** In the **GUI** go to the Monitoring > VNFs > firewall menu option and show the **CPU load** 
+**Felipe:** In the **GUI** go to the `Monitoring > VNFs > firewall` menu option and show the **CPU load** 
 
 All this must have fired an alarm in our monitoring subsystem, as you can see in the GUI.
 
@@ -109,7 +113,12 @@ While the service instance is updated, I'd like to show you what is happening be
 
 **José:** Show supporting slides, **Update a Service**
 
+Let's see if the service instance has been updated, now having its new SSM.
+
 # Checking the SSM's effectiveness
+Please remember the developer introduced this new SSM because an alarm was fired about the excessive CPU load his/her service was producing. So let's check the firewall VNF, was this was happening.
+
+**Felipe:** In the **GUI** go to the `Monitoring > VNFs > firewall` menu option and show the **CPU load** 
 
 # Key takeaways
 This slide summarises the **key takeaways** from the SONATA Service Platform demo.
