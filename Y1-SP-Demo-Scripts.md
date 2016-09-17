@@ -7,11 +7,14 @@ It is assumed that:
 1. SDK's demo ended with `son-push` pushing a valid `package` through the interface with the SP.
 
 # Service Platform high level description
+From now on, we will demonstrate the work done during the first year of the project, in the Service Platform. This Service Platform has the following physical architecture.
 
-**José:** Show supporting slides, **SP Infrastructure at a glance**.
+**José:** Show supporting slides, **SP Infrastructure at a glance**, explaining them.
+
+We are now going to demonstrate the usage of the platform. Felipe will be at the commands, while I will talk about what happening, with the help of this presentation here.
 
 # On-boarding a package
-This demonstration picks up where the SDK one left: with a package containing one service and two functions that has been submitted to the SONATA's Service Platform.
+So, this demonstration picks up where the SDK one left: with a package containing one service and two functions that has been submitted to the SONATA's Service Platform.
 
 **Felipe**: In the **GUI**, show `packages`, `services` and `functions`.
 
@@ -32,8 +35,20 @@ Ok, the request has been done from the BSS to the Service Platform, and while it
 
 **José:** Show supporting slides, **Instantiating a Service**.
 
+Let's see if the service has been successfully instantiated...
+
+**Felipe:** In the **BSS**, show **Network Services Instances** (status should be **normal operation**)
+
+It is.  
 
 # Using an instantiated service
+Ok, now the service can be used. Let's do it by first knowing which IP address has been given to its functions.
+
+**Felipe:** In the **GUI** 
+
+**Felipe:** In the **GUI** go to the Monitoring > VNFs > vTC menu option and look for the **IP address**.
+
+
 
 # Monitoring the service
 Monitoring is one of the crucial processes for the **Operations** (the **Ops**, on **DevOps**). And monitoring in highly dynamic environment, such as the ones related with NFV/SDN, must be at least as dynamic.
