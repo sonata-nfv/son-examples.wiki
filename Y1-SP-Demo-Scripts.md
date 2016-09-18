@@ -123,12 +123,9 @@ Please remember the developer introduced this new SSM because an alarm was fired
 # Key takeaways
 This slide summarises the **key takeaways** from the SONATA Service Platform demo.
 
-## Fast time-to-market
-From 'concept', through 'deploy', to 'usage' (and even trough 're-deploy')...
- 
-## Specific and Function Managers
-A Service Platform that must be prepared to work with 3rd party services and functions can not manage all those services and function in the same way. From the 'classical' service and function management perspective, this 'case-by-case' management need might feel ineffective and inefficient, 
-## Reuse of already defined functions
-## Openness: REST-based interfaces, in JSON or YAML
-## Flexibility: plugin- and message-based architecture
-## Scalability: microservice-based architecture
+* **Fast time-to-market:** From 'concept', through 'deploy', to 'usage' (and even trough 're-deploy')...
+* **Specific and Function Managers:** A Service Platform that must be prepared to work with 3rd party services and functions can not manage all those services and function in the same way. From the 'classical' service and function management perspective, this 'case-by-case' management need might feel ineffective and inefficient, 
+* **Reuse of already defined functions:**
+* **Openness: REST-based interfaces, in JSON or YAML:**
+* **Flexibility: plugin- and message-based architecture:**
+* **Scalability: microservice-based architecture:**
