@@ -120,12 +120,14 @@ Please remember the developer introduced this new SSM because an alarm was fired
 
 **Felipe:** In the **GUI** go to the `Monitoring > VNFs > firewall` menu option and show the **CPU load** 
 
+As you can see, the SSM did its work, lowering the CPU load.
+
 # Key takeaways
 This slide summarises the **key takeaways** from the SONATA Service Platform demo.
 
-* **Fast time-to-market:** From 'concept', through 'deploy', to 'usage' (and even trough 're-deploy')...
-* **Specific and Function Managers:** A Service Platform that must be prepared to work with 3rd party services and functions can not manage all those services and function in the same way. From the 'classical' service and function management perspective, this 'case-by-case' management need might feel ineffective and inefficient, 
-* **Reuse of already defined functions:**
+* **Fast time-to-market:** From 'concept', through 'deploy', to 'usage' (and even trough 're-deploy'), and although this was a simple service we have demonstrated, we've shown that is possible to have very short cycles -- this is one of the 5G KPIs, to have a service deployed in minutes instead of days;
+* **Specific and Function Managers:** A Service Platform that must be prepared to work with 3rd party services and functions can not manage all those services and function in the same way. From the 'classical' service and function management perspective, this 'case-by-case' management need might feel ineffective and inefficient, but SONATA provides this Specific Manager approach to address this issue in exactly the opposite way, effective and efficient;
+* **Reuse of already defined functions:** a new or updated package may contain references to already existing services and packages, thus 
 * **Openness: REST-based interfaces, in JSON or YAML:**
 * **Flexibility: plugin- and message-based architecture:**
 * **Scalability: microservice-based architecture:**
