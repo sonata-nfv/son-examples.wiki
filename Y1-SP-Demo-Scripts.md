@@ -18,7 +18,9 @@ So, this demonstration picks up where the SDK one left: with a package containin
 
 **Felipe**: In the **GUI**, show `packages`, `services` and `functions`.
 
-This can be seen in the Service Platform's GUI. Please note that the package is really an 'aggregator' of services and functions for the Service Platform. Packages are not relevant on the Service Platform's realm, apart from that.
+This can be seen in the Service Platform's GUI. Please note that the package is really an 'aggregator' of services and functions for the Service Platform. Packages are not relevant on the Service Platform's realm, apart from that. Package on-boarding is made in the Gatekeeper, the Service Platform's entry component that validates, decomposes and stores the package content. Let's se this in detail:
+
+**José:** Show the demo slides related to the **Package On-boarding**.
 
 # Instantiating a service
 Services that are part of the Service Platform's provider Catalogue can be made available to the Business Support Systems (BSS), for End-Users to instantiate them.
@@ -128,6 +130,6 @@ This slide summarises the **key takeaways** from the SONATA Service Platform dem
 * **Fast time-to-market:** From 'concept', through 'deploy', to 'usage' (and even trough 're-deploy'), and although this was a simple service we have demonstrated, we've shown that is possible to have very short cycles -- this is one of the 5G KPIs, to have a service deployed in minutes instead of days;
 * **Specific and Function Managers:** A Service Platform that must be prepared to work with 3rd party services and functions can not manage all those services and function in the same way. From the 'classical' service and function management perspective, this 'case-by-case' management need might feel ineffective and inefficient, but SONATA provides this Specific Manager approach to address this issue in exactly the opposite way, effective and efficient;
 * **Reuse of already defined functions:** a new or updated package may contain references to already existing services and packages, thus 
-* **Openness: REST-based interfaces, in JSON or YAML:**
-* **Flexibility: plugin- and message-based architecture:**
-* **Scalability: microservice-based architecture:**
+* **Openness, by using REST-based interfaces, in JSON or YAML:** by publishing the Service Platform's interfaces and using common technologies and languages, like the ones mentioned, we lower barriers to adoption of the SONATA Service Platform by the Open-source community;
+* **Flexibility, with a plugin- and message-based architecture:** no Service Platform provider can ever anticipate ALL the needs of the developers that will use it, so the flexibility of a plugin- and message-based architecture is crucial. A plugin that can be developed and deployed to address a specific issue of a concrete service is really powerful;
+* **Scalability, by using microservice-based architecture:** 
