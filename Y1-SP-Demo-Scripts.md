@@ -11,7 +11,7 @@ From now on, we will demonstrate the work done during the first year of the proj
 
 **José:** Show supporting slides, **SP Infrastructure at a glance**, explaining them.
 
-We are now going to demonstrate the usage of the platform. Felipe will be at the commands, while I will talk about what happening, with the help of this presentation here.
+We are now going to demonstrate the usage of the platform. Felipe will be at the commands, while I will talk about what is happening, with the help of this presentation here.
 
 # On-boarding a package
 So, this demonstration picks up where the SDK one left: with a package containing one service and two functions that has been submitted to the SONATA's Service Platform.
