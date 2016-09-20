@@ -18,7 +18,7 @@ So, this demonstration picks up where the SDK one left: with a package containin
 
 **Felipe**: In the **GUI**, show `packages`, `services` and `functions`.
 
-This can be seen in the Service Platform's GUI. Please note that the package is really an 'aggregator' of services and functions for the Service Platform. Packages are not relevant on the Service Platform's realm, apart from that. Package on-boarding is made in the Gatekeeper, the Service Platform's entry component that validates, decomposes and stores the package content. Let's se this in detail:
+This can be seen in the Service Platform's GUI. Please note that the package is really an 'aggregator' of services and functions for the Service Platform. Packages are only relevant within the Service Platform's realm, and not apart from that. Package on-boarding is made in the Gatekeeper, the Service Platform's entry component that validates, decomposes and stores the package content. Let's se this in detail:
 
 **José:** Show the demo slides related to the **Package On-boarding**.
 
