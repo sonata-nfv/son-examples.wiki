@@ -33,7 +33,7 @@ From these available services the End-User can choose the one that he/she wants 
 
 **Felipe:** In the **BSS**, show `Requests`.
 
-Ok, the request has been done from the BSS to the Service Platform, and while it is being `INSTANTIATING`, let's see in more detail how that really happens.
+Ok, the request has been done from the BSS to the Service Platform, and while it is `INSTANTIATING`, let's see in more detail how that really happens.
 
 **José:** Show supporting slides, **Instantiating a Service**.
 
