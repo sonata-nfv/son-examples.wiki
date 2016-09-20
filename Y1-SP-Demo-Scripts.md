@@ -58,6 +58,8 @@ As we have told you before, one of the consequences of a successful instantiatio
 
 As you can see, both functions are working fine. 
 
+**José:** Show supporting slides, **Monitoring a service**
+
 When the developer wrote the NSD, he/she has included in it a monitoring rule that will make the monitoring system send an alert whenever the **CPU load is higher than 85% for a number of consecutive seconds**. Let's use the service a bit and check that **Ops** related flow.
 
 # Using an instantiated service
