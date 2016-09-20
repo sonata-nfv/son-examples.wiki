@@ -119,7 +119,7 @@ curl -X POST http://172.17.0.10:8080/stats/flowentry/add -v -d '{"dpid": 1, "coo
 
 # push package to SP to hand over to WP4
 cd son-examples/service-projects/sonata-fw-vtc-service-sp/
-son-push -U target/sonata-fw-vtc-service-sp.son http://sp.int3.sonata-nfv.eu:32001
+son-push http://demo.sonata-nfv.eu:32001 -U target/sonata-fw-vtc-service-sp.son
 
 
 ```
