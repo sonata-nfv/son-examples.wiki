@@ -9,6 +9,7 @@ Example service projects that include NSDs, VNFDs, etc. The projects are given a
 
 #### Emulator
 
+* `sonata-demo`: Generic example service.
 * `sonata-empty-service-emu`: Simple service chain with three empty VNFs (UPB) [Tutorial](https://github.com/sonata-nfv/son-emu/wiki/Example-2).
 * `sonata-snort-service-emu`: Service with a single Snort VNF (UPB) [Tutorial](https://github.com/sonata-nfv/son-emu/wiki/Example-3).
 * `sonata-sdk-test-service-emu`: Service with 2 empty ubuntu VNFs chained to each other (iMinds).
@@ -17,6 +18,11 @@ Example service projects that include NSDs, VNFDs, etc. The projects are given a
 * `sonata-fw-vtc-service-emu`: This will be the service for the Y1 review of son-emu (UPB).
 * `sonata-fw-dpi-service-emu`: Service with a Firewall (ovs+Ryu) and DPI (Snort) (iMinds).
 * `sonata-fw-service-emu` : Service with a single firewall VNF to test the firewall in the emulator (iMinds).
+* `sonata-stress-service-emu`: Service that runs VNFs to stress the host CPU (UPB).
+* `sonata-vtc-service-sp`: VTC only service for SP (UCL/Atos).
+* `sonata-fw-service-sp`: Firewall only service for SP (UCL/Atos).
+* `sonata-fw-vtc-service-sp`: Firewall and VTC service (Y1 demo) (UCL/Atos).
+* `sonata-fw-vtc-service-update-sp`: Firewall and VTC service (Y1 demo), update package (UCL/Atos).
 
 #### Service Platform
 
@@ -26,7 +32,7 @@ Example service projects that include NSDs, VNFDs, etc. The projects are given a
 
 To package the given service projects you need the [son-cli](https://github.com/sonata-nfv/son-cli) tools to be installed on your machine and an empty workspace has to be initialized.
 
-In `services/` do ...
+In `service-projects/` do ...
 
 ```
 ./pack.sh
