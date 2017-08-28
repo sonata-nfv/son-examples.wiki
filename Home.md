@@ -49,6 +49,8 @@ Example VNF implementations. Most of them are given as Docker container configur
 * `sonata-son-emu-sap-docker`: Generic container that can be used to be deployed as SAP (Service Access Point) for a service deployed in the SONATA SDK emulator. This container has some basic functionality to generate and capture traffic (iMinds).
 * `sonata-fw-vnf-docker` : Firewall implemented by a Ryu Openflow controller and OpenVSwithc in one single VNF (iMinds).
 * `sonata-fw-vnf-vm` : Firewall implemented by a Ryu Openflow controller and OpenVSwithc in one single VNF. Exported as a Vagrant-built VM. (iMinds).
+* `sonata-stress-vnf-docker` : Empty container that runs the `stress` tool to fully utilize the CPU (UPB).
+
 
 ### Build
 
