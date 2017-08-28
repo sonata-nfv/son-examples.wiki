@@ -2,9 +2,9 @@
 
 text text text
 
-## Services
+## List of Services
 
-## VNFs
+## List of VNFs
 
 ## Year 1 demo documentation
 This wiki also contains the documentation of the main demo shown after the first year of the SONATA project. However, the following documentation pages are explicitly marked as **deprecated**:
