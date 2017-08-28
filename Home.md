@@ -1,9 +1,8 @@
 # son-examples
 
-text text text
+Example service projects that include NSDs, VNFDs, etc. The projects are given as source code and have to be packed before they can be pushed to the service platform or the emulator.
 
 ## Example Services
-Example service projects that include NSDs, VNFDs, etc. The projects are given as source code and have to be packed before they can be pushed to the service platform or the emulator.
 
 ### List of Services
 
